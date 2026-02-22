@@ -1,0 +1,22 @@
+{
+  "name": "xiaohongshu-publisher",
+  "version": "1.0.0",
+  "description": "小红书自动发布工具 - 通过Playwright自动化发布图文内容",
+  "main": "publish.js",
+  "scripts": {
+    "start": "node publish.js",
+    "test": "node publish.js"
+  },
+  "keywords": [
+    "xiaohongshu",
+    "小红书",
+    "automation",
+    "playwright",
+    "publisher"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
