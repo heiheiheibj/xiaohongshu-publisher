@@ -434,7 +434,7 @@ if (require.main === module) {
     const exampleOptions = {
         title: '测试文章标题',
         content: '这是测试文章的正文内容，用于验证自动发布功能是否正常工作。',
-        images: [],
+        images: ["D:\\小红书发布SKILL\\tp.jpg","D:\\小红书发布SKILL\\foo-19300.png"],
         mode: 'save' // 改为 'publish' 可以直接发布
     };
 
